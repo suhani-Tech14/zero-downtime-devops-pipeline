@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # nodejs-getting-started
 
 A barebones Node.js app using [Express](https://expressjs.com/).
@@ -64,3 +65,6 @@ For more information about using Node.js on Heroku, see these Dev Center article
 
 [cedar]: https://devcenter.heroku.com/articles/generations#cedar
 [fir]: https://devcenter.heroku.com/articles/generations#fir
+=======
+# zero-downtime-devops-pipeline
+>>>>>>> de11e6ce674b1fb06433127ba664f3dae14bbe39
